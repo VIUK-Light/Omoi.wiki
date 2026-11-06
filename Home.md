@@ -1,1 +1,1 @@
-Welcome to the Omoi wiki!
+Omoi wikiへようこそ！
